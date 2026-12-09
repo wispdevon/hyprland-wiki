@@ -50,6 +50,19 @@ There are 3 modes:
   These popups let you **Deny**, **Allow until the app exits**, or **Allow until Hyprland exits**.
 - `deny`: Don't ask, always deny the application access.
 
+With permission enforcement enabled, set `ecosystem:permission_prompt_allow_remember` to `false` to show only **Deny** and **Allow Once** in prompts for identified Wayland clients.
+**Allow Once** grants permission for the lifetime of that Wayland connection.
+This applies to screencopy, cursor position, and input capture prompts that offer **Allow and Remember**.
+
+```lua
+hl.config({
+    ecosystem = {
+        enforce_permissions = true,
+        permission_prompt_allow_remember = false,
+    },
+})
+```
+
 ### Permission list
 
 #### screencopy

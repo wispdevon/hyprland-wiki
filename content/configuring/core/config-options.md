@@ -783,6 +783,7 @@ Category: `ecosystem`
 | enforce_permissions | Whether to enable [permission control](../advanced-configuration/permissions) | bool | `false` | |
 | no_donation_nag | Disable the popup that shows up twice a year encouraging to donate | bool | `false` | |
 | no_update_news | Disable the popup that shows up when you update Hyprland to a new version | bool | `false` | |
+| permission_prompt_allow_remember | Whether [permission prompts](../advanced-configuration/permissions#permission-modes) offer **Allow and Remember** when Hyprland can identify the requesting Wayland client | bool | `true` | |
 
 ### Quirks
 
